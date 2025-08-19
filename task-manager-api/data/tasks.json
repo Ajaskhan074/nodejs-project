@@ -1,0 +1,38 @@
+[
+  {
+    "id": 2,
+    "title": "Read REST best practices",
+    "description": "Review MDN HTTP methods and status codes",
+    "status": "in-progress",
+    "priority": "medium",
+    "createdAt": "2025-01-15T10:30:00Z",
+    "updatedAt": "2025-01-15T10:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Refactor code & add docs",
+    "description": "Write README and clean comments",
+    "status": "completed",
+    "priority": "low",
+    "createdAt": "2025-01-15T10:30:00Z",
+    "updatedAt": "2025-01-15T10:30:00Z"
+  },
+  {
+    "id": "4a44a80b-590a-4acc-a32a-617c3fa0e039",
+    "title": "node.js Learning",
+    "description": "Master node.js fundemantals",
+    "priority": "high",
+    "status": "pending",
+    "createdAt": "2025-08-13T04:10:42.179Z",
+    "updatedAt": "2025-08-13T04:10:42.179Z"
+  },
+  {
+    "id": "22790217-31aa-4c1b-8e14-d1ab1e70eb5f",
+    "title": "node.js Learning",
+    "description": "Master node.js fundemantals",
+    "priority": "high",
+    "status": "pending",
+    "createdAt": "2025-08-13T05:31:45.102Z",
+    "updatedAt": "2025-08-13T05:31:45.102Z"
+  }
+]
